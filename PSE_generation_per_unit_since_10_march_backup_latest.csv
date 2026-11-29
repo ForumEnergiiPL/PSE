@@ -1376618,3 +1376618,1300 @@ ZGR22S01,29.11.2026 00:00,185.2253,Zielona Góra,Generacja
 LZA31S10,29.11.2026 00:00,130.3,Łaziska 3,Generacja
 LZA32S11,29.11.2026 00:00,128.6,Łaziska 3,Generacja
 ZRN_4-01,29.11.2026 00:00,-4.3984,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 00:15,253.5257,Bełchatów,Generacja
+BEL 2-03,29.11.2026 00:15,261.2516,Bełchatów,Generacja
+BEL 2-04,29.11.2026 00:15,262.7498,Bełchatów,Generacja
+BEL 2-05,29.11.2026 00:15,281.5377,Bełchatów,Generacja
+BEL 4-06,29.11.2026 00:15,271.0306,Bełchatów,Generacja
+BEL 4-08,29.11.2026 00:15,196.804,Bełchatów,Generacja
+BEL 4-09,29.11.2026 00:15,216.0717,Bełchatów,Generacja
+BEL 4-10,29.11.2026 00:15,216.9822,Bełchatów,Generacja
+BEL 4-11,29.11.2026 00:15,217.5077,Bełchatów,Generacja
+CHZ21S01,29.11.2026 00:15,39.12,Chorzów,Generacja
+CHZ21S02,29.11.2026 00:15,38.97,Chorzów,Generacja
+CZN_1S01,29.11.2026 00:15,177.9,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 00:15,221.2,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 00:15,181.2,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 00:15,152.2,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 00:15,80.371,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 00:15,109.657,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 00:15,107.376,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 00:15,687.7,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 00:15,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 00:15,129.7,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 00:15,130.1,Jaworzno 3,Generacja
+JW3_2S04,29.11.2026 00:15,140.4,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 00:15,130.2,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 00:15,96.81,Katowice,Generacja
+KOZ11S02,29.11.2026 00:15,134.1979,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 00:15,145.1973,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 00:15,144.3478,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 00:15,136.1759,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 00:15,144.9097,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 00:15,292,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 00:15,465.1,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 00:15,89.5,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 00:15,80.7,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 00:15,312.8,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 00:15,411.4,Opole,Generacja
+OPL 4-06,29.11.2026 00:15,439.7,Opole,Generacja
+OSB_1S03,29.11.2026 00:15,143.7,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 00:15,129.9,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 00:15,123.7,Połaniec,Generacja
+POL_2S04,29.11.2026 00:15,139.9,Połaniec,Generacja
+POL24S09,29.11.2026 00:15,180,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 00:15,312.3705,Płock,Generacja
+RYB 2-06,29.11.2026 00:15,123.2,Rybnik,Generacja
+SNA22S05,29.11.2026 00:15,58.5,Skawina,Generacja
+TUR 2-03,29.11.2026 00:15,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 00:15,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 00:15,102.8,Turów,Generacja
+TUR 2-06,29.11.2026 00:15,103.1,Turów,Generacja
+TUR 4-11,29.11.2026 00:15,198.9,Turów,Generacja
+ZGR22S01,29.11.2026 00:15,174.7854,Zielona Góra,Generacja
+LZA31S10,29.11.2026 00:15,129.6,Łaziska 3,Generacja
+LZA32S11,29.11.2026 00:15,129,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 00:15,-4.551,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 00:30,221.8676,Bełchatów,Generacja
+BEL 2-03,29.11.2026 00:30,227.4276,Bełchatów,Generacja
+BEL 2-04,29.11.2026 00:30,229.5153,Bełchatów,Generacja
+BEL 2-05,29.11.2026 00:30,256.1017,Bełchatów,Generacja
+BEL 4-06,29.11.2026 00:30,252.6746,Bełchatów,Generacja
+BEL 4-08,29.11.2026 00:30,184.3012,Bełchatów,Generacja
+BEL 4-09,29.11.2026 00:30,185.7007,Bełchatów,Generacja
+BEL 4-10,29.11.2026 00:30,184.7587,Bełchatów,Generacja
+BEL 4-11,29.11.2026 00:30,185.2205,Bełchatów,Generacja
+CHZ21S01,29.11.2026 00:30,45.14,Chorzów,Generacja
+CHZ21S02,29.11.2026 00:30,44.67,Chorzów,Generacja
+CZN_1S01,29.11.2026 00:30,177.6,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 00:30,232.4,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 00:30,175.5,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 00:30,152,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 00:30,91.609,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 00:30,112.761,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 00:30,100.56,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 00:30,781.8,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 00:30,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 00:30,129,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 00:30,129.6,Jaworzno 3,Generacja
+JW3_2S04,29.11.2026 00:30,137.9,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 00:30,132,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 00:30,96.93,Katowice,Generacja
+KOZ11S02,29.11.2026 00:30,133.1261,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 00:30,144.1754,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 00:30,144.3466,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 00:30,133.246,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 00:30,144.4283,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 00:30,291.3,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 00:30,472.6,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 00:30,89.4,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 00:30,81.2,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 00:30,342.2,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 00:30,410.5,Opole,Generacja
+OPL 4-06,29.11.2026 00:30,411.9,Opole,Generacja
+OSB_1S03,29.11.2026 00:30,144.5,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 00:30,130,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 00:30,132.6,Połaniec,Generacja
+POL_2S04,29.11.2026 00:30,140.7,Połaniec,Generacja
+POL24S09,29.11.2026 00:30,181.5,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 00:30,312.4942,Płock,Generacja
+RYB 2-06,29.11.2026 00:30,123.3,Rybnik,Generacja
+SNA22S05,29.11.2026 00:30,58.3,Skawina,Generacja
+TUR 2-03,29.11.2026 00:30,102.4,Turów,Generacja
+TUR 2-04,29.11.2026 00:30,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 00:30,103.3,Turów,Generacja
+TUR 2-06,29.11.2026 00:30,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 00:30,199,Turów,Generacja
+ZGR22S01,29.11.2026 00:30,144.8498,Zielona Góra,Generacja
+LZA31S10,29.11.2026 00:30,130.1,Łaziska 3,Generacja
+LZA32S11,29.11.2026 00:30,128.4,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 00:30,-4.0932,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 00:45,218.0631,Bełchatów,Generacja
+BEL 2-03,29.11.2026 00:45,197.4697,Bełchatów,Generacja
+BEL 2-04,29.11.2026 00:45,219.8137,Bełchatów,Generacja
+BEL 2-05,29.11.2026 00:45,222.7047,Bełchatów,Generacja
+BEL 4-06,29.11.2026 00:45,216.436,Bełchatów,Generacja
+BEL 4-08,29.11.2026 00:45,184.5778,Bełchatów,Generacja
+BEL 4-09,29.11.2026 00:45,185.7792,Bełchatów,Generacja
+BEL 4-10,29.11.2026 00:45,186.0416,Bełchatów,Generacja
+BEL 4-11,29.11.2026 00:45,185.7739,Bełchatów,Generacja
+CHZ21S01,29.11.2026 00:45,44.67,Chorzów,Generacja
+CHZ21S02,29.11.2026 00:45,44.35,Chorzów,Generacja
+CZN_1S01,29.11.2026 00:45,177.3,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 00:45,232,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 00:45,154.3,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 00:45,152,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 00:45,83.578,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 00:45,115.904,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 00:45,104.11,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 00:45,659.6,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 00:45,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 00:45,130,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 00:45,129.6,Jaworzno 3,Generacja
+JW3_2S04,29.11.2026 00:45,80.9,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 00:45,131.8,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 00:45,96.82,Katowice,Generacja
+KOZ11S02,29.11.2026 00:45,138.228,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 00:45,144.1528,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 00:45,143.9983,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 00:45,138.754,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 00:45,144.2072,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 00:45,295.9,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 00:45,497.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 00:45,89.3,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 00:45,80.9,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 00:45,316,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 00:45,410.8,Opole,Generacja
+OPL 4-06,29.11.2026 00:45,409.9,Opole,Generacja
+OSB_1S03,29.11.2026 00:45,144.9,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 00:45,130.2,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 00:45,137.2,Połaniec,Generacja
+POL_2S04,29.11.2026 00:45,137.6,Połaniec,Generacja
+POL24S09,29.11.2026 00:45,181,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 00:45,313.368,Płock,Generacja
+RYB 2-06,29.11.2026 00:45,123.5,Rybnik,Generacja
+SNA22S05,29.11.2026 00:45,56.8,Skawina,Generacja
+TUR 2-03,29.11.2026 00:45,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 00:45,103.4,Turów,Generacja
+TUR 2-05,29.11.2026 00:45,103,Turów,Generacja
+TUR 2-06,29.11.2026 00:45,103.6,Turów,Generacja
+TUR 4-11,29.11.2026 00:45,198.8,Turów,Generacja
+ZGR22S01,29.11.2026 00:45,129.7747,Zielona Góra,Generacja
+LZA31S10,29.11.2026 00:45,129.2,Łaziska 3,Generacja
+LZA32S11,29.11.2026 00:45,128.6,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 00:45,-4.2458,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 01:00,218.1369,Bełchatów,Generacja
+BEL 2-03,29.11.2026 01:00,196.0351,Bełchatów,Generacja
+BEL 2-04,29.11.2026 01:00,217.7978,Bełchatów,Generacja
+BEL 2-05,29.11.2026 01:00,185.0373,Bełchatów,Generacja
+BEL 4-06,29.11.2026 01:00,184.6613,Bełchatów,Generacja
+BEL 4-08,29.11.2026 01:00,184.8927,Bełchatów,Generacja
+BEL 4-09,29.11.2026 01:00,185.9113,Bełchatów,Generacja
+BEL 4-10,29.11.2026 01:00,185.2446,Bełchatów,Generacja
+BEL 4-11,29.11.2026 01:00,185.9746,Bełchatów,Generacja
+CHZ21S01,29.11.2026 01:00,52.11,Chorzów,Generacja
+CHZ21S02,29.11.2026 01:00,51.96,Chorzów,Generacja
+CZN_1S01,29.11.2026 01:00,177.4,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 01:00,232.7,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 01:00,141.3,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 01:00,152,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 01:00,85.724,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 01:00,121.013,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 01:00,91.325,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 01:00,520.3,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 01:00,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 01:00,129.4,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 01:00,129.1,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 01:00,132,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 01:00,97.16,Katowice,Generacja
+KOZ11S02,29.11.2026 01:00,150.6551,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 01:00,159.7662,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 01:00,159.875,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 01:00,149.5052,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 01:00,160.015,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 01:00,339.6,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 01:00,528.9,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 01:00,81,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 01:00,78.6,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 01:00,291.8,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 01:00,411.3,Opole,Generacja
+OPL 4-06,29.11.2026 01:00,411.1,Opole,Generacja
+OSB_1S03,29.11.2026 01:00,144.1,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 01:00,144.5,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 01:00,139.7,Połaniec,Generacja
+POL_2S04,29.11.2026 01:00,139.9,Połaniec,Generacja
+POL24S09,29.11.2026 01:00,180.8,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 01:00,314.0011,Płock,Generacja
+RYB 2-06,29.11.2026 01:00,123.3,Rybnik,Generacja
+SNA22S05,29.11.2026 01:00,56.8,Skawina,Generacja
+TUR 2-03,29.11.2026 01:00,102.1,Turów,Generacja
+TUR 2-04,29.11.2026 01:00,103.1,Turów,Generacja
+TUR 2-05,29.11.2026 01:00,102.8,Turów,Generacja
+TUR 2-06,29.11.2026 01:00,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 01:00,195.5,Turów,Generacja
+ZGR22S01,29.11.2026 01:00,129.9249,Zielona Góra,Generacja
+LZA31S10,29.11.2026 01:00,130.2,Łaziska 3,Generacja
+LZA32S11,29.11.2026 01:00,128.6,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 01:00,-4.3984,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 01:15,219.1217,Bełchatów,Generacja
+BEL 2-03,29.11.2026 01:15,198.7971,Bełchatów,Generacja
+BEL 2-04,29.11.2026 01:15,218.5983,Bełchatów,Generacja
+BEL 2-05,29.11.2026 01:15,183.685,Bełchatów,Generacja
+BEL 4-06,29.11.2026 01:15,182.7152,Bełchatów,Generacja
+BEL 4-08,29.11.2026 01:15,183.8334,Bełchatów,Generacja
+BEL 4-09,29.11.2026 01:15,186.6754,Bełchatów,Generacja
+BEL 4-10,29.11.2026 01:15,186.0994,Bełchatów,Generacja
+BEL 4-11,29.11.2026 01:15,185.9474,Bełchatów,Generacja
+CHZ21S01,29.11.2026 01:15,52.59,Chorzów,Generacja
+CHZ21S02,29.11.2026 01:15,52.43,Chorzów,Generacja
+CZN_1S01,29.11.2026 01:15,177.9,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 01:15,242.2,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 01:15,157.5,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 01:15,151.7,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 01:15,88.615,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 01:15,105.13,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 01:15,78.548,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 01:15,586,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 01:15,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 01:15,129.6,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 01:15,129.9,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 01:15,131.7,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 01:15,97.28,Katowice,Generacja
+KOZ11S02,29.11.2026 01:15,165.213,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 01:15,174.577,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 01:15,173.5851,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 01:15,165.9826,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 01:15,174.8536,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 01:15,341.4,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 01:15,528.8,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 01:15,80.4,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 01:15,77.8,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 01:15,283,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 01:15,438.3,Opole,Generacja
+OPL 4-06,29.11.2026 01:15,413.3,Opole,Generacja
+OSB_1S03,29.11.2026 01:15,144.4,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 01:15,159,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 01:15,160.2,Połaniec,Generacja
+POL_2S04,29.11.2026 01:15,138,Połaniec,Generacja
+POL24S09,29.11.2026 01:15,181,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 01:15,314.8221,Płock,Generacja
+RYB 2-06,29.11.2026 01:15,123.2,Rybnik,Generacja
+SNA22S05,29.11.2026 01:15,57.6,Skawina,Generacja
+TUR 2-03,29.11.2026 01:15,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 01:15,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 01:15,103.6,Turów,Generacja
+TUR 2-06,29.11.2026 01:15,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 01:15,198.8,Turów,Generacja
+ZGR22S01,29.11.2026 01:15,129.9249,Zielona Góra,Generacja
+LZA31S10,29.11.2026 01:15,130,Łaziska 3,Generacja
+LZA32S11,29.11.2026 01:15,129.6,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 01:15,-4.3984,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 01:30,218.7259,Bełchatów,Generacja
+BEL 2-03,29.11.2026 01:30,196.341,Bełchatów,Generacja
+BEL 2-04,29.11.2026 01:30,216.4294,Bełchatów,Generacja
+BEL 2-05,29.11.2026 01:30,183.4889,Bełchatów,Generacja
+BEL 4-06,29.11.2026 01:30,181.5812,Bełchatów,Generacja
+BEL 4-08,29.11.2026 01:30,185.6395,Bełchatów,Generacja
+BEL 4-09,29.11.2026 01:30,186.3206,Bełchatów,Generacja
+BEL 4-10,29.11.2026 01:30,185.6575,Bełchatów,Generacja
+BEL 4-11,29.11.2026 01:30,185.7784,Bełchatów,Generacja
+CHZ21S01,29.11.2026 01:30,52.43,Chorzów,Generacja
+CHZ21S02,29.11.2026 01:30,52.43,Chorzów,Generacja
+CZN_1S01,29.11.2026 01:30,177.1,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 01:30,277.7,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 01:30,140.6,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 01:30,151.9,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 01:30,95.61,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 01:30,107.606,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 01:30,71.934,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 01:30,707.8,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 01:30,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 01:30,129.1,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 01:30,130.9,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 01:30,131.5,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 01:30,97.5,Katowice,Generacja
+KOZ11S02,29.11.2026 01:30,173.033,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 01:30,174.1267,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 01:30,173.0579,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 01:30,175.0017,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 01:30,174.8015,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 01:30,358.6,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 01:30,576.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 01:30,80.9,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 01:30,76.7,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 01:30,285.8,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 01:30,440,Opole,Generacja
+OPL 4-06,29.11.2026 01:30,413,Opole,Generacja
+OSB_1S03,29.11.2026 01:30,144.4,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 01:30,158.9,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 01:30,153,Połaniec,Generacja
+POL_2S04,29.11.2026 01:30,141.6,Połaniec,Generacja
+POL24S09,29.11.2026 01:30,180.9,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 01:30,314.2397,Płock,Generacja
+RYB 2-06,29.11.2026 01:30,123.4,Rybnik,Generacja
+SNA22S05,29.11.2026 01:30,57,Skawina,Generacja
+TUR 2-03,29.11.2026 01:30,102.6,Turów,Generacja
+TUR 2-04,29.11.2026 01:30,103.2,Turów,Generacja
+TUR 2-05,29.11.2026 01:30,102.6,Turów,Generacja
+TUR 2-06,29.11.2026 01:30,103.5,Turów,Generacja
+TUR 4-11,29.11.2026 01:30,196.5,Turów,Generacja
+ZGR22S01,29.11.2026 01:30,130.0966,Zielona Góra,Generacja
+LZA31S10,29.11.2026 01:30,129.8,Łaziska 3,Generacja
+LZA32S11,29.11.2026 01:30,128.6,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 01:30,-4.551,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 01:45,218.4296,Bełchatów,Generacja
+BEL 2-03,29.11.2026 01:45,197.2273,Bełchatów,Generacja
+BEL 2-04,29.11.2026 01:45,213.4442,Bełchatów,Generacja
+BEL 2-05,29.11.2026 01:45,182.7029,Bełchatów,Generacja
+BEL 4-06,29.11.2026 01:45,184.1371,Bełchatów,Generacja
+BEL 4-08,29.11.2026 01:45,184.2602,Bełchatów,Generacja
+BEL 4-09,29.11.2026 01:45,186.8239,Bełchatów,Generacja
+BEL 4-10,29.11.2026 01:45,186.1334,Bełchatów,Generacja
+BEL 4-11,29.11.2026 01:45,185.7688,Bełchatów,Generacja
+CHZ21S01,29.11.2026 01:45,52.27,Chorzów,Generacja
+CHZ21S02,29.11.2026 01:45,52.59,Chorzów,Generacja
+CZN_1S01,29.11.2026 01:45,176.8,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 01:45,296.4,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 01:45,129.4,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 01:45,152.2,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 01:45,111.88,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 01:45,110,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 01:45,86.251,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 01:45,772.8,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 01:45,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 01:45,129.5,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 01:45,130.2,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 01:45,131,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 01:45,96.97,Katowice,Generacja
+KOZ11S02,29.11.2026 01:45,170.0313,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 01:45,173.0596,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 01:45,173.3848,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 01:45,174.5012,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 01:45,174.6939,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 01:45,367.8,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 01:45,600.1,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 01:45,82.3,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 01:45,77.1,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 01:45,259.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 01:45,431.8,Opole,Generacja
+OPL 4-06,29.11.2026 01:45,413.6,Opole,Generacja
+OSB_1S03,29.11.2026 01:45,143.6,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 01:45,158.9,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 01:45,146.9,Połaniec,Generacja
+POL_2S04,29.11.2026 01:45,140.5,Połaniec,Generacja
+POL24S09,29.11.2026 01:45,180.6,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 01:45,313.399,Płock,Generacja
+RYB 2-06,29.11.2026 01:45,123.6,Rybnik,Generacja
+SNA22S05,29.11.2026 01:45,57.6,Skawina,Generacja
+TUR 2-03,29.11.2026 01:45,102.1,Turów,Generacja
+TUR 2-04,29.11.2026 01:45,103.2,Turów,Generacja
+TUR 2-05,29.11.2026 01:45,101,Turów,Generacja
+TUR 2-06,29.11.2026 01:45,103.6,Turów,Generacja
+TUR 4-11,29.11.2026 01:45,195.4,Turów,Generacja
+ZGR22S01,29.11.2026 01:45,129.8176,Zielona Góra,Generacja
+LZA31S10,29.11.2026 01:45,128.8,Łaziska 3,Generacja
+LZA32S11,29.11.2026 01:45,128.7,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 01:45,-4.4366,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 01:45,-6.4965,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 02:00,228.4108,Bełchatów,Generacja
+BEL 2-03,29.11.2026 02:00,217.4076,Bełchatów,Generacja
+BEL 2-04,29.11.2026 02:00,235.2039,Bełchatów,Generacja
+BEL 2-05,29.11.2026 02:00,187.877,Bełchatów,Generacja
+BEL 4-06,29.11.2026 02:00,182.4529,Bełchatów,Generacja
+BEL 4-08,29.11.2026 02:00,184.8222,Bełchatów,Generacja
+BEL 4-09,29.11.2026 02:00,196.1034,Bełchatów,Generacja
+BEL 4-10,29.11.2026 02:00,216.4785,Bełchatów,Generacja
+BEL 4-11,29.11.2026 02:00,213.088,Bełchatów,Generacja
+CHZ21S01,29.11.2026 02:00,52.59,Chorzów,Generacja
+CHZ21S02,29.11.2026 02:00,52.59,Chorzów,Generacja
+CZN_1S01,29.11.2026 02:00,177.1,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 02:00,299.6,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 02:00,129.9,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 02:00,152.1,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 02:00,111.865,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 02:00,107.028,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 02:00,86.514,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 02:00,743.5,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 02:00,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 02:00,129,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 02:00,129.3,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 02:00,131,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 02:00,97.03,Katowice,Generacja
+KOZ11S02,29.11.2026 02:00,160.2049,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 02:00,174.8912,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 02:00,173.8999,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 02:00,165.5723,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 02:00,174.7633,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 02:00,341.7,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 02:00,551.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 02:00,84.9,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 02:00,77.7,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 02:00,296.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 02:00,411.4,Opole,Generacja
+OPL 4-06,29.11.2026 02:00,411.4,Opole,Generacja
+OSB_1S03,29.11.2026 02:00,143.7,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 02:00,150.3,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 02:00,157.4,Połaniec,Generacja
+POL_2S04,29.11.2026 02:00,140.3,Połaniec,Generacja
+POL24S09,29.11.2026 02:00,180.8,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 02:00,314.9042,Płock,Generacja
+RYB 2-06,29.11.2026 02:00,123.6,Rybnik,Generacja
+SNA22S05,29.11.2026 02:00,56.6,Skawina,Generacja
+TUR 2-03,29.11.2026 02:00,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 02:00,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 02:00,103.3,Turów,Generacja
+TUR 2-06,29.11.2026 02:00,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 02:00,198.7,Turów,Generacja
+ZGR22S01,29.11.2026 02:00,130.0322,Zielona Góra,Generacja
+LZA31S10,29.11.2026 02:00,129.5,Łaziska 3,Generacja
+LZA32S11,29.11.2026 02:00,128.3,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 02:00,-4.551,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 02:00,-5.5428,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 02:15,229.3946,Bełchatów,Generacja
+BEL 2-03,29.11.2026 02:15,231.6531,Bełchatów,Generacja
+BEL 2-04,29.11.2026 02:15,268.7385,Bełchatów,Generacja
+BEL 2-05,29.11.2026 02:15,188.9113,Bełchatów,Generacja
+BEL 4-06,29.11.2026 02:15,183.0923,Bełchatów,Generacja
+BEL 4-08,29.11.2026 02:15,184.4586,Bełchatów,Generacja
+BEL 4-09,29.11.2026 02:15,197.0968,Bełchatów,Generacja
+BEL 4-10,29.11.2026 02:15,250.1775,Bełchatów,Generacja
+BEL 4-11,29.11.2026 02:15,245.8338,Bełchatów,Generacja
+CHZ21S01,29.11.2026 02:15,53.06,Chorzów,Generacja
+CHZ21S02,29.11.2026 02:15,52.91,Chorzów,Generacja
+CZN_1S01,29.11.2026 02:15,177.4,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 02:15,299.7,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 02:15,129,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 02:15,152.6,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 02:15,104.026,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 02:15,104.496,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 02:15,86.226,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 02:15,744.6,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 02:15,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 02:15,129.9,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 02:15,129.9,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 02:15,132.1,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 02:15,97.08,Katowice,Generacja
+KOZ11S02,29.11.2026 02:15,183.6713,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 02:15,180.5243,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 02:15,184.2778,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 02:15,188.1834,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 02:15,185.4566,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 02:15,397,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 02:15,670,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 02:15,83.6,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 02:15,78.4,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 02:15,336.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 02:15,414.3,Opole,Generacja
+OPL 4-06,29.11.2026 02:15,410.1,Opole,Generacja
+OSB_1S03,29.11.2026 02:15,142.9,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 02:15,190,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 02:15,168.1,Połaniec,Generacja
+POL_2S04,29.11.2026 02:15,148.6,Połaniec,Generacja
+POL24S09,29.11.2026 02:15,180.8,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 02:15,314.8555,Płock,Generacja
+RYB 2-06,29.11.2026 02:15,123,Rybnik,Generacja
+SNA22S05,29.11.2026 02:15,56.1,Skawina,Generacja
+TUR 2-03,29.11.2026 02:15,102.1,Turów,Generacja
+TUR 2-04,29.11.2026 02:15,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 02:15,102.7,Turów,Generacja
+TUR 2-06,29.11.2026 02:15,103.3,Turów,Generacja
+TUR 4-11,29.11.2026 02:15,198.8,Turów,Generacja
+ZGR22S01,29.11.2026 02:15,130.0215,Zielona Góra,Generacja
+LZA31S10,29.11.2026 02:15,130.3,Łaziska 3,Generacja
+LZA32S11,29.11.2026 02:15,129.3,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 02:15,-3.4447,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 02:15,-2.6818,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 02:15,-198.1041,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 02:30,218.445,Bełchatów,Generacja
+BEL 2-03,29.11.2026 02:30,213.5949,Bełchatów,Generacja
+BEL 2-04,29.11.2026 02:30,283.408,Bełchatów,Generacja
+BEL 2-05,29.11.2026 02:30,183.3288,Bełchatów,Generacja
+BEL 4-06,29.11.2026 02:30,182.8729,Bełchatów,Generacja
+BEL 4-08,29.11.2026 02:30,184.9694,Bełchatów,Generacja
+BEL 4-09,29.11.2026 02:30,186.2383,Bełchatów,Generacja
+BEL 4-10,29.11.2026 02:30,282.2326,Bełchatów,Generacja
+BEL 4-11,29.11.2026 02:30,278.4154,Bełchatów,Generacja
+CHZ21S01,29.11.2026 02:30,53.22,Chorzów,Generacja
+CHZ21S02,29.11.2026 02:30,52.91,Chorzów,Generacja
+CZN_1S01,29.11.2026 02:30,178.2,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 02:30,299.8,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 02:30,130.7,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 02:30,152.3,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 02:30,113.366,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 02:30,99.401,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 02:30,93.118,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 02:30,745.9,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 02:30,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 02:30,129.7,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 02:30,129.7,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 02:30,131.9,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 02:30,97.12,Katowice,Generacja
+KOZ11S02,29.11.2026 02:30,161.6337,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 02:30,158.136,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 02:30,169.2089,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 02:30,162.4363,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 02:30,162.3657,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 02:30,391.6,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 02:30,682.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 02:30,81.7,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 02:30,77.4,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 02:30,334.2,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 02:30,411.6,Opole,Generacja
+OPL 4-06,29.11.2026 02:30,410.6,Opole,Generacja
+OSB_1S03,29.11.2026 02:30,143.7,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 02:30,193.3,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 02:30,141.3,Połaniec,Generacja
+POL_2S04,29.11.2026 02:30,164.5,Połaniec,Generacja
+POL24S09,29.11.2026 02:30,180.5,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 02:30,316.2071,Płock,Generacja
+RYB 2-06,29.11.2026 02:30,123.3,Rybnik,Generacja
+SNA22S05,29.11.2026 02:30,56.3,Skawina,Generacja
+TUR 2-03,29.11.2026 02:30,102.4,Turów,Generacja
+TUR 2-04,29.11.2026 02:30,103,Turów,Generacja
+TUR 2-05,29.11.2026 02:30,103.5,Turów,Generacja
+TUR 2-06,29.11.2026 02:30,103.5,Turów,Generacja
+TUR 4-11,29.11.2026 02:30,200.9,Turów,Generacja
+ZGR22S01,29.11.2026 02:30,129.9893,Zielona Góra,Generacja
+LZA31S10,29.11.2026 02:30,130.1,Łaziska 3,Generacja
+LZA32S11,29.11.2026 02:30,128.9,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 02:30,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 02:30,-3.7881,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 02:30,-198.4474,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 02:45,249.3543,Bełchatów,Generacja
+BEL 2-03,29.11.2026 02:45,245.7777,Bełchatów,Generacja
+BEL 2-04,29.11.2026 02:45,313.8712,Bełchatów,Generacja
+BEL 2-05,29.11.2026 02:45,183.3165,Bełchatów,Generacja
+BEL 4-06,29.11.2026 02:45,183.8771,Bełchatów,Generacja
+BEL 4-08,29.11.2026 02:45,185.1348,Bełchatów,Generacja
+BEL 4-09,29.11.2026 02:45,218.9818,Bełchatów,Generacja
+BEL 4-10,29.11.2026 02:45,282.0906,Bełchatów,Generacja
+BEL 4-11,29.11.2026 02:45,278.8159,Bełchatów,Generacja
+CHZ21S01,29.11.2026 02:45,52.59,Chorzów,Generacja
+CHZ21S02,29.11.2026 02:45,52.59,Chorzów,Generacja
+CZN_1S01,29.11.2026 02:45,177.6,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 02:45,301.2,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 02:45,129.2,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 02:45,151.6,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 02:45,100.154,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 02:45,99.779,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 02:45,113.79,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 02:45,744.7,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 02:45,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 02:45,130.3,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 02:45,130.5,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 02:45,131.5,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 02:45,97.04,Katowice,Generacja
+KOZ11S02,29.11.2026 02:45,152.9051,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 02:45,167.0347,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 02:45,167.5075,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 02:45,158.9988,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 02:45,168.6458,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 02:45,377.2,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 02:45,626.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 02:45,80.1,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 02:45,77.6,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 02:45,351.6,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 02:45,410.5,Opole,Generacja
+OPL 4-06,29.11.2026 02:45,411.6,Opole,Generacja
+OSB_1S03,29.11.2026 02:45,143.8,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 02:45,192.4,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 02:45,140.8,Połaniec,Generacja
+POL_2S04,29.11.2026 02:45,148.9,Połaniec,Generacja
+POL24S09,29.11.2026 02:45,180.5,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 02:45,312.4884,Płock,Generacja
+RYB 2-06,29.11.2026 02:45,123.1,Rybnik,Generacja
+SNA22S05,29.11.2026 02:45,56.3,Skawina,Generacja
+TUR 2-03,29.11.2026 02:45,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 02:45,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 02:45,103,Turów,Generacja
+TUR 2-06,29.11.2026 02:45,103.3,Turów,Generacja
+TUR 4-11,29.11.2026 02:45,198.8,Turów,Generacja
+ZGR22S01,29.11.2026 02:45,129.7854,Zielona Góra,Generacja
+LZA31S10,29.11.2026 02:45,129.9,Łaziska 3,Generacja
+LZA32S11,29.11.2026 02:45,128.6,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 02:45,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 02:45,-4.7417,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 02:45,-198.1041,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 03:00,218.4181,Bełchatów,Generacja
+BEL 2-03,29.11.2026 03:00,215.6796,Bełchatów,Generacja
+BEL 2-04,29.11.2026 03:00,282.1601,Bełchatów,Generacja
+BEL 2-05,29.11.2026 03:00,183.6261,Bełchatów,Generacja
+BEL 4-06,29.11.2026 03:00,182.2022,Bełchatów,Generacja
+BEL 4-08,29.11.2026 03:00,184.9745,Bełchatów,Generacja
+BEL 4-09,29.11.2026 03:00,200.2713,Bełchatów,Generacja
+BEL 4-10,29.11.2026 03:00,281.8886,Bełchatów,Generacja
+BEL 4-11,29.11.2026 03:00,279.8239,Bełchatów,Generacja
+CHZ21S01,29.11.2026 03:00,47.04,Chorzów,Generacja
+CHZ21S02,29.11.2026 03:00,46.89,Chorzów,Generacja
+CZN_1S01,29.11.2026 03:00,177.4,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 03:00,298.3,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 03:00,129.8,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 03:00,152.2,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 03:00,90.702,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 03:00,101.931,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 03:00,125.223,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 03:00,721,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 03:00,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 03:00,129.5,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 03:00,130.4,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 03:00,131.6,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 03:00,97.26,Katowice,Generacja
+KOZ11S02,29.11.2026 03:00,148.3032,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 03:00,153.6071,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 03:00,151.5862,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 03:00,149.9653,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 03:00,147.1383,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 03:00,341.7,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 03:00,630.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 03:00,81.1,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 03:00,77.4,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 03:00,354.6,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 03:00,411.9,Opole,Generacja
+OPL 4-06,29.11.2026 03:00,410.6,Opole,Generacja
+OSB_1S03,29.11.2026 03:00,123.3,Ostrołęka B,Generacja
+OSB_2S02,29.11.2026 03:00,178,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 03:00,138,Połaniec,Generacja
+POL_2S04,29.11.2026 03:00,148.3,Połaniec,Generacja
+POL24S09,29.11.2026 03:00,180.9,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 03:00,312.9437,Płock,Generacja
+RYB 2-06,29.11.2026 03:00,123.2,Rybnik,Generacja
+SNA22S05,29.11.2026 03:00,56.9,Skawina,Generacja
+TUR 2-03,29.11.2026 03:00,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 03:00,103.2,Turów,Generacja
+TUR 2-05,29.11.2026 03:00,102.8,Turów,Generacja
+TUR 2-06,29.11.2026 03:00,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 03:00,198.8,Turów,Generacja
+ZGR22S01,29.11.2026 03:00,129.9785,Zielona Góra,Generacja
+LZA31S10,29.11.2026 03:00,130.1,Łaziska 3,Generacja
+LZA32S11,29.11.2026 03:00,128.5,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 03:00,-4.2458,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 03:00,-4.7799,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 03:00,-198.6,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 03:15,218.3043,Bełchatów,Generacja
+BEL 2-03,29.11.2026 03:15,182.1843,Bełchatów,Generacja
+BEL 2-04,29.11.2026 03:15,253.5131,Bełchatów,Generacja
+BEL 2-05,29.11.2026 03:15,182.5696,Bełchatów,Generacja
+BEL 4-06,29.11.2026 03:15,182.7472,Bełchatów,Generacja
+BEL 4-08,29.11.2026 03:15,185.3095,Bełchatów,Generacja
+BEL 4-09,29.11.2026 03:15,186.4603,Bełchatów,Generacja
+BEL 4-10,29.11.2026 03:15,281.2718,Bełchatów,Generacja
+BEL 4-11,29.11.2026 03:15,247.0257,Bełchatów,Generacja
+CHZ21S01,29.11.2026 03:15,53.54,Chorzów,Generacja
+CHZ21S02,29.11.2026 03:15,53.38,Chorzów,Generacja
+CZN_1S01,29.11.2026 03:15,177.4,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 03:15,299.3,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 03:15,129.9,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 03:15,152.4,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 03:15,96.487,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 03:15,114.176,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 03:15,119.676,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 03:15,639.5,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 03:15,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 03:15,128.7,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 03:15,128.9,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 03:15,130.5,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 03:15,97.14,Katowice,Generacja
+KOZ11S02,29.11.2026 03:15,160.2465,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 03:15,158.9786,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 03:15,171.3999,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 03:15,162.0133,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 03:15,160.2778,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 03:15,392,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 03:15,672.6,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 03:15,78.9,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 03:15,79.3,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 03:15,347.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 03:15,411.4,Opole,Generacja
+OPL 4-06,29.11.2026 03:15,411,Opole,Generacja
+OSB_2S02,29.11.2026 03:15,192.1,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 03:15,140.3,Połaniec,Generacja
+POL_2S04,29.11.2026 03:15,146.8,Połaniec,Generacja
+POL24S09,29.11.2026 03:15,181,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 03:15,313.1228,Płock,Generacja
+RYB 2-06,29.11.2026 03:15,122.8,Rybnik,Generacja
+SNA22S05,29.11.2026 03:15,57.3,Skawina,Generacja
+TUR 2-03,29.11.2026 03:15,102.4,Turów,Generacja
+TUR 2-04,29.11.2026 03:15,103.1,Turów,Generacja
+TUR 2-05,29.11.2026 03:15,102.9,Turów,Generacja
+TUR 2-06,29.11.2026 03:15,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 03:15,198.5,Turów,Generacja
+ZGR22S01,29.11.2026 03:15,130.0536,Zielona Góra,Generacja
+LZA31S10,29.11.2026 03:15,129.8,Łaziska 3,Generacja
+LZA32S11,29.11.2026 03:15,129.2,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 03:15,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 03:15,-4.9325,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 03:15,-198.4092,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 03:30,218.1834,Bełchatów,Generacja
+BEL 2-03,29.11.2026 03:30,181.6135,Bełchatów,Generacja
+BEL 2-04,29.11.2026 03:30,250.885,Bełchatów,Generacja
+BEL 2-05,29.11.2026 03:30,183.0096,Bełchatów,Generacja
+BEL 4-06,29.11.2026 03:30,182.7022,Bełchatów,Generacja
+BEL 4-08,29.11.2026 03:30,183.7794,Bełchatów,Generacja
+BEL 4-09,29.11.2026 03:30,185.601,Bełchatów,Generacja
+BEL 4-10,29.11.2026 03:30,281.473,Bełchatów,Generacja
+BEL 4-11,29.11.2026 03:30,246.521,Bełchatów,Generacja
+CHZ21S01,29.11.2026 03:30,53.54,Chorzów,Generacja
+CHZ21S02,29.11.2026 03:30,53.54,Chorzów,Generacja
+CZN_1S01,29.11.2026 03:30,177.4,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 03:30,299.1,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 03:30,129.3,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 03:30,151.9,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 03:30,92.605,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 03:30,116.627,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 03:30,110.562,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 03:30,588.9,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 03:30,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 03:30,128.8,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 03:30,129.5,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 03:30,128.5,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 03:30,96.95,Katowice,Generacja
+KOZ11S02,29.11.2026 03:30,162.2135,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 03:30,174.7303,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 03:30,184.3761,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 03:30,172.1725,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 03:30,174.9091,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 03:30,401,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 03:30,715.8,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 03:30,77.1,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 03:30,83.6,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 03:30,338.8,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 03:30,411.4,Opole,Generacja
+OPL 4-06,29.11.2026 03:30,411,Opole,Generacja
+OSB_2S02,29.11.2026 03:30,192.6,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 03:30,139.9,Połaniec,Generacja
+POL_2S04,29.11.2026 03:30,146.6,Połaniec,Generacja
+POL24S09,29.11.2026 03:30,180.9,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 03:30,312.6818,Płock,Generacja
+RYB 2-06,29.11.2026 03:30,123.3,Rybnik,Generacja
+SNA22S05,29.11.2026 03:30,58,Skawina,Generacja
+TUR 2-03,29.11.2026 03:30,102.2,Turów,Generacja
+TUR 2-04,29.11.2026 03:30,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 03:30,102.6,Turów,Generacja
+TUR 2-06,29.11.2026 03:30,103.5,Turów,Generacja
+TUR 4-11,29.11.2026 03:30,198.9,Turów,Generacja
+ZGR22S01,29.11.2026 03:30,130.0644,Zielona Góra,Generacja
+LZA31S10,29.11.2026 03:30,129.8,Łaziska 3,Generacja
+LZA32S11,29.11.2026 03:30,128.9,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 03:30,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 03:30,-5.0851,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 03:30,-198.4474,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 03:45,219.1585,Bełchatów,Generacja
+BEL 2-03,29.11.2026 03:45,184.3962,Bełchatów,Generacja
+BEL 2-04,29.11.2026 03:45,248.4231,Bełchatów,Generacja
+BEL 2-05,29.11.2026 03:45,184.3148,Bełchatów,Generacja
+BEL 4-06,29.11.2026 03:45,183.6832,Bełchatów,Generacja
+BEL 4-08,29.11.2026 03:45,185.5562,Bełchatów,Generacja
+BEL 4-09,29.11.2026 03:45,187.0875,Bełchatów,Generacja
+BEL 4-10,29.11.2026 03:45,281.0991,Bełchatów,Generacja
+BEL 4-11,29.11.2026 03:45,247.5923,Bełchatów,Generacja
+CHZ21S01,29.11.2026 03:45,46.57,Chorzów,Generacja
+CHZ21S02,29.11.2026 03:45,46.25,Chorzów,Generacja
+CZN_1S01,29.11.2026 03:45,174.4,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 03:45,297.3,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 03:45,129.3,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 03:45,152,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 03:45,92.09,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 03:45,121.153,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 03:45,93.07,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 03:45,494,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 03:45,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 03:45,129.4,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 03:45,131.7,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 03:45,130.2,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 03:45,97.1,Katowice,Generacja
+KOZ11S02,29.11.2026 03:45,168.6956,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 03:45,180.2807,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 03:45,177.5573,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 03:45,171.5318,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 03:45,177.1117,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 03:45,433,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 03:45,804.7,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 03:45,77.6,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 03:45,82.7,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 03:45,355,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 03:45,411.9,Opole,Generacja
+OPL 4-06,29.11.2026 03:45,413.8,Opole,Generacja
+OSB_2S02,29.11.2026 03:45,177.8,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 03:45,151.1,Połaniec,Generacja
+POL_2S04,29.11.2026 03:45,146.4,Połaniec,Generacja
+POL24S09,29.11.2026 03:45,180.6,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 03:45,313.8006,Płock,Generacja
+RYB 2-06,29.11.2026 03:45,123.4,Rybnik,Generacja
+SNA22S05,29.11.2026 03:45,57.9,Skawina,Generacja
+TUR 2-03,29.11.2026 03:45,102.6,Turów,Generacja
+TUR 2-04,29.11.2026 03:45,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 03:45,102.7,Turów,Generacja
+TUR 2-06,29.11.2026 03:45,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 03:45,195.1,Turów,Generacja
+ZGR22S01,29.11.2026 03:45,129.9571,Zielona Góra,Generacja
+LZA31S10,29.11.2026 03:45,129.7,Łaziska 3,Generacja
+LZA32S11,29.11.2026 03:45,128.5,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 03:45,-4.5892,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 03:45,-5.0851,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 03:45,-198.7526,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 04:00,218.7889,Bełchatów,Generacja
+BEL 2-03,29.11.2026 04:00,181.9951,Bełchatów,Generacja
+BEL 2-04,29.11.2026 04:00,271.5867,Bełchatów,Generacja
+BEL 2-05,29.11.2026 04:00,183.3358,Bełchatów,Generacja
+BEL 4-06,29.11.2026 04:00,182.0998,Bełchatów,Generacja
+BEL 4-08,29.11.2026 04:00,184.5958,Bełchatów,Generacja
+BEL 4-09,29.11.2026 04:00,187.2364,Bełchatów,Generacja
+BEL 4-10,29.11.2026 04:00,281.7259,Bełchatów,Generacja
+BEL 4-11,29.11.2026 04:00,246.0368,Bełchatów,Generacja
+CHZ21S01,29.11.2026 04:00,46.57,Chorzów,Generacja
+CHZ21S02,29.11.2026 04:00,46.57,Chorzów,Generacja
+CZN_1S01,29.11.2026 04:00,176.5,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 04:00,299.3,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 04:00,128.9,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 04:00,151.9,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 04:00,99.783,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 04:00,120.092,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 04:00,74.588,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 04:00,498.2,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 04:00,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 04:00,129,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 04:00,131,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 04:00,132.8,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 04:00,97.14,Katowice,Generacja
+KOZ11S02,29.11.2026 04:00,165.5081,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 04:00,174.3154,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 04:00,185.9282,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 04:00,162.9803,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 04:00,180.9485,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 04:00,448.3,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 04:00,783.1,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 04:00,79.8,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 04:00,82.5,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 04:00,372.6,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 04:00,411.7,Opole,Generacja
+OPL 4-06,29.11.2026 04:00,411.9,Opole,Generacja
+OSB_2S02,29.11.2026 04:00,177.9,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 04:00,140.6,Połaniec,Generacja
+POL_2S04,29.11.2026 04:00,146.9,Połaniec,Generacja
+POL24S09,29.11.2026 04:00,181,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 04:00,313.647,Płock,Generacja
+RYB 2-06,29.11.2026 04:00,123.5,Rybnik,Generacja
+SNA22S05,29.11.2026 04:00,57.1,Skawina,Generacja
+TUR 2-03,29.11.2026 04:00,102.2,Turów,Generacja
+TUR 2-04,29.11.2026 04:00,103.1,Turów,Generacja
+TUR 2-05,29.11.2026 04:00,102.9,Turów,Generacja
+TUR 2-06,29.11.2026 04:00,103.7,Turów,Generacja
+TUR 4-11,29.11.2026 04:00,198.7,Turów,Generacja
+ZGR22S01,29.11.2026 04:00,130.1395,Zielona Góra,Generacja
+LZA31S10,29.11.2026 04:00,128.8,Łaziska 3,Generacja
+LZA32S11,29.11.2026 04:00,128.1,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 04:00,-4.5129,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 04:00,-4.7417,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 04:00,-198.2567,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 04:15,218.0118,Bełchatów,Generacja
+BEL 2-03,29.11.2026 04:15,206.8293,Bełchatów,Generacja
+BEL 2-04,29.11.2026 04:15,272.2287,Bełchatów,Generacja
+BEL 2-05,29.11.2026 04:15,183.1556,Bełchatów,Generacja
+BEL 4-06,29.11.2026 04:15,181.8598,Bełchatów,Generacja
+BEL 4-08,29.11.2026 04:15,183.8409,Bełchatów,Generacja
+BEL 4-09,29.11.2026 04:15,208.2053,Bełchatów,Generacja
+BEL 4-10,29.11.2026 04:15,259.3487,Bełchatów,Generacja
+BEL 4-11,29.11.2026 04:15,252.414,Bełchatów,Generacja
+CHZ21S01,29.11.2026 04:15,47.2,Chorzów,Generacja
+CHZ21S02,29.11.2026 04:15,46.73,Chorzów,Generacja
+CZN_1S01,29.11.2026 04:15,175.9,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 04:15,285.5,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 04:15,129.3,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 04:15,152.1,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 04:15,101.083,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 04:15,123.206,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 04:15,69.297,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 04:15,497.4,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 04:15,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 04:15,129.6,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 04:15,129,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 04:15,130.8,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 04:15,97.18,Katowice,Generacja
+KOZ11S02,29.11.2026 04:15,155.0851,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 04:15,159.4392,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 04:15,159.4826,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 04:15,151.8548,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 04:15,159.8536,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 04:15,411.2,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 04:15,662.6,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 04:15,79.5,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 04:15,82,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 04:15,382.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 04:15,412,Opole,Generacja
+OPL 4-06,29.11.2026 04:15,410.4,Opole,Generacja
+OSB_2S02,29.11.2026 04:15,159.1,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 04:15,140.2,Połaniec,Generacja
+POL_2S04,29.11.2026 04:15,140.1,Połaniec,Generacja
+POL24S09,29.11.2026 04:15,180.8,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 04:15,312.805,Płock,Generacja
+RYB 2-06,29.11.2026 04:15,123.1,Rybnik,Generacja
+SNA22S05,29.11.2026 04:15,57.2,Skawina,Generacja
+TUR 2-03,29.11.2026 04:15,102.1,Turów,Generacja
+TUR 2-04,29.11.2026 04:15,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 04:15,103.6,Turów,Generacja
+TUR 2-06,29.11.2026 04:15,103.6,Turów,Generacja
+TUR 4-11,29.11.2026 04:15,200,Turów,Generacja
+ZGR22S01,29.11.2026 04:15,130.1073,Zielona Góra,Generacja
+LZA31S10,29.11.2026 04:15,129,Łaziska 3,Generacja
+LZA32S11,29.11.2026 04:15,128.7,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 04:15,-4.4747,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 04:15,-4.5892,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 04:15,-198.2567,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 04:30,218.3343,Bełchatów,Generacja
+BEL 2-03,29.11.2026 04:30,213.0354,Bełchatów,Generacja
+BEL 2-04,29.11.2026 04:30,258.5587,Bełchatów,Generacja
+BEL 2-05,29.11.2026 04:30,183.2597,Bełchatów,Generacja
+BEL 4-06,29.11.2026 04:30,185.0068,Bełchatów,Generacja
+BEL 4-08,29.11.2026 04:30,185.5364,Bełchatów,Generacja
+BEL 4-09,29.11.2026 04:30,218.289,Bełchatów,Generacja
+BEL 4-10,29.11.2026 04:30,258.4358,Bełchatów,Generacja
+BEL 4-11,29.11.2026 04:30,263.3491,Bełchatów,Generacja
+CHZ21S01,29.11.2026 04:30,53.7,Chorzów,Generacja
+CHZ21S02,29.11.2026 04:30,53.7,Chorzów,Generacja
+CZN_1S01,29.11.2026 04:30,176.7,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 04:30,285.1,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 04:30,129,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 04:30,152,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 04:30,117.423,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 04:30,121.448,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 04:30,75.222,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 04:30,649,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 04:30,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 04:30,129.4,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 04:30,129.2,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 04:30,131.1,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 04:30,96.77,Katowice,Generacja
+KOZ11S02,29.11.2026 04:30,160.5081,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 04:30,157.8438,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 04:30,166.2483,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 04:30,162.4705,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 04:30,165.7529,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 04:30,353,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 04:30,605.4,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 04:30,78.1,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 04:30,81.9,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 04:30,393,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 04:30,412.5,Opole,Generacja
+OPL 4-06,29.11.2026 04:30,412.7,Opole,Generacja
+OSB_2S02,29.11.2026 04:30,144.4,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 04:30,140,Połaniec,Generacja
+POL_2S04,29.11.2026 04:30,148.4,Połaniec,Generacja
+POL24S09,29.11.2026 04:30,180.8,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 04:30,312.7837,Płock,Generacja
+RYB 2-06,29.11.2026 04:30,123,Rybnik,Generacja
+SNA22S05,29.11.2026 04:30,57.7,Skawina,Generacja
+TUR 2-03,29.11.2026 04:30,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 04:30,103.2,Turów,Generacja
+TUR 2-05,29.11.2026 04:30,103.4,Turów,Generacja
+TUR 2-06,29.11.2026 04:30,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 04:30,199.2,Turów,Generacja
+ZGR22S01,29.11.2026 04:30,129.7639,Zielona Góra,Generacja
+LZA31S10,29.11.2026 04:30,130.2,Łaziska 3,Generacja
+LZA32S11,29.11.2026 04:30,128.7,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 04:30,-4.5892,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 04:30,-4.5892,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 04:30,-198.1041,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 04:45,218.7568,Bełchatów,Generacja
+BEL 2-03,29.11.2026 04:45,195.7853,Bełchatów,Generacja
+BEL 2-04,29.11.2026 04:45,236.8039,Bełchatów,Generacja
+BEL 2-05,29.11.2026 04:45,182.8115,Bełchatów,Generacja
+BEL 4-06,29.11.2026 04:45,182.6056,Bełchatów,Generacja
+BEL 4-08,29.11.2026 04:45,185.1306,Bełchatów,Generacja
+BEL 4-09,29.11.2026 04:45,186.7657,Bełchatów,Generacja
+BEL 4-10,29.11.2026 04:45,246.8725,Bełchatów,Generacja
+BEL 4-11,29.11.2026 04:45,235.4258,Bełchatów,Generacja
+CHZ21S01,29.11.2026 04:45,53.22,Chorzów,Generacja
+CHZ21S02,29.11.2026 04:45,53.38,Chorzów,Generacja
+CZN_1S01,29.11.2026 04:45,177.1,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 04:45,285.5,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 04:45,129.4,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 04:45,151.6,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 04:45,127.033,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 04:45,125.448,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 04:45,76.237,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 04:45,722.2,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 04:45,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 04:45,129,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 04:45,129.8,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 04:45,130.5,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 04:45,96.86,Katowice,Generacja
+KOZ11S02,29.11.2026 04:45,160.522,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 04:45,157.6487,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 04:45,159.3171,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 04:45,162.1927,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 04:45,160.3947,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 04:45,361.6,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 04:45,612.2,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 04:45,77.7,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 04:45,81.8,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 04:45,403.6,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 04:45,411.9,Opole,Generacja
+OPL 4-06,29.11.2026 04:45,411.3,Opole,Generacja
+OSB_2S02,29.11.2026 04:45,144.1,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 04:45,140,Połaniec,Generacja
+POL_2S04,29.11.2026 04:45,140.5,Połaniec,Generacja
+POL24S09,29.11.2026 04:45,180.8,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 04:45,312.5734,Płock,Generacja
+RYB 2-06,29.11.2026 04:45,123.4,Rybnik,Generacja
+SNA22S05,29.11.2026 04:45,56.4,Skawina,Generacja
+TUR 2-03,29.11.2026 04:45,102.2,Turów,Generacja
+TUR 2-04,29.11.2026 04:45,103.1,Turów,Generacja
+TUR 2-05,29.11.2026 04:45,103.2,Turów,Generacja
+TUR 2-06,29.11.2026 04:45,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 04:45,198.7,Turów,Generacja
+ZGR22S01,29.11.2026 04:45,130.0966,Zielona Góra,Generacja
+LZA31S10,29.11.2026 04:45,129.8,Łaziska 3,Generacja
+LZA32S11,29.11.2026 04:45,128.1,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 04:45,-4.2458,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 04:45,-3.8262,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 04:45,-198.2567,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 05:00,219.155,Bełchatów,Generacja
+BEL 2-03,29.11.2026 05:00,221.4159,Bełchatów,Generacja
+BEL 2-04,29.11.2026 05:00,225.5051,Bełchatów,Generacja
+BEL 2-05,29.11.2026 05:00,183.4946,Bełchatów,Generacja
+BEL 4-06,29.11.2026 05:00,183.1216,Bełchatów,Generacja
+BEL 4-08,29.11.2026 05:00,184.806,Bełchatów,Generacja
+BEL 4-09,29.11.2026 05:00,197.8407,Bełchatów,Generacja
+BEL 4-10,29.11.2026 05:00,216.381,Bełchatów,Generacja
+BEL 4-11,29.11.2026 05:00,202.7125,Bełchatów,Generacja
+CHZ21S01,29.11.2026 05:00,46.57,Chorzów,Generacja
+CHZ21S02,29.11.2026 05:00,46.41,Chorzów,Generacja
+CZN_1S01,29.11.2026 05:00,177.4,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 05:00,263.2,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 05:00,129.8,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 05:00,152.2,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 05:00,128.202,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 05:00,125.469,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 05:00,87.565,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 05:00,719.7,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 05:00,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 05:00,129.3,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 05:00,130.3,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 05:00,131.2,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 05:00,97.15,Katowice,Generacja
+KOZ11S02,29.11.2026 05:00,149.452,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 05:00,155.7326,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 05:00,156.3634,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 05:00,146.8102,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 05:00,154.5862,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 05:00,320.3,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 05:00,549.6,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 05:00,77.4,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 05:00,82.3,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 05:00,460,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 05:00,411.2,Opole,Generacja
+OPL 4-06,29.11.2026 05:00,412.2,Opole,Generacja
+OSB_2S02,29.11.2026 05:00,130.1,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 05:00,140.3,Połaniec,Generacja
+POL_2S04,29.11.2026 05:00,140.1,Połaniec,Generacja
+POL24S09,29.11.2026 05:00,173.5,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 05:00,311.5367,Płock,Generacja
+RYB 2-06,29.11.2026 05:00,122.7,Rybnik,Generacja
+SNA22S05,29.11.2026 05:00,56.5,Skawina,Generacja
+TUR 2-03,29.11.2026 05:00,102.3,Turów,Generacja
+TUR 2-04,29.11.2026 05:00,103.2,Turów,Generacja
+TUR 2-05,29.11.2026 05:00,103.3,Turów,Generacja
+TUR 2-06,29.11.2026 05:00,102.5,Turów,Generacja
+TUR 4-11,29.11.2026 05:00,200.2,Turów,Generacja
+ZGR22S01,29.11.2026 05:00,129.9464,Zielona Góra,Generacja
+LZA31S10,29.11.2026 05:00,130.1,Łaziska 3,Generacja
+LZA32S11,29.11.2026 05:00,129,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 05:00,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 05:00,-4.1314,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 05:00,-198.1041,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 05:15,218.2374,Bełchatów,Generacja
+BEL 2-03,29.11.2026 05:15,219.5863,Bełchatów,Generacja
+BEL 2-04,29.11.2026 05:15,221.5391,Bełchatów,Generacja
+BEL 2-05,29.11.2026 05:15,183.481,Bełchatów,Generacja
+BEL 4-06,29.11.2026 05:15,183.3245,Bełchatów,Generacja
+BEL 4-08,29.11.2026 05:15,185.5043,Bełchatów,Generacja
+BEL 4-09,29.11.2026 05:15,186.4304,Bełchatów,Generacja
+BEL 4-10,29.11.2026 05:15,206.5874,Bełchatów,Generacja
+BEL 4-11,29.11.2026 05:15,188.6179,Bełchatów,Generacja
+CHZ21S01,29.11.2026 05:15,48.95,Chorzów,Generacja
+CHZ21S02,29.11.2026 05:15,48.63,Chorzów,Generacja
+CZN_1S01,29.11.2026 05:15,177.8,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 05:15,230.4,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 05:15,129.8,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 05:15,152.4,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 05:15,120.12,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 05:15,123.105,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 05:15,93.951,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 05:15,703.2,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 05:15,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 05:15,128.8,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 05:15,129.3,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 05:15,130.9,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 05:15,96.85,Katowice,Generacja
+KOZ11S02,29.11.2026 05:15,142.8883,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 05:15,144.5006,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 05:15,145.077,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 05:15,142.9786,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 05:15,145.3981,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 05:15,315.1,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 05:15,515.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 05:15,77.3,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 05:15,82.5,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 05:15,483.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 05:15,411.1,Opole,Generacja
+OPL 4-06,29.11.2026 05:15,411.9,Opole,Generacja
+OSB_2S02,29.11.2026 05:15,130.2,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 05:15,139.9,Połaniec,Generacja
+POL_2S04,29.11.2026 05:15,139.1,Połaniec,Generacja
+POL24S09,29.11.2026 05:15,169.8,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 05:15,310.2908,Płock,Generacja
+RYB 2-06,29.11.2026 05:15,123.7,Rybnik,Generacja
+SNA22S05,29.11.2026 05:15,56.9,Skawina,Generacja
+TUR 2-03,29.11.2026 05:15,102.2,Turów,Generacja
+TUR 2-04,29.11.2026 05:15,103.2,Turów,Generacja
+TUR 2-05,29.11.2026 05:15,102.7,Turów,Generacja
+TUR 2-06,29.11.2026 05:15,103.6,Turów,Generacja
+TUR 4-11,29.11.2026 05:15,198.7,Turów,Generacja
+ZGR22S01,29.11.2026 05:15,131.9742,Zielona Góra,Generacja
+LZA31S10,29.11.2026 05:15,129.6,Łaziska 3,Generacja
+LZA32S11,29.11.2026 05:15,128.5,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 05:15,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 05:15,-4.2458,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 05:15,-198.2185,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 05:30,219.3034,Bełchatów,Generacja
+BEL 2-03,29.11.2026 05:30,222.172,Bełchatów,Generacja
+BEL 2-04,29.11.2026 05:30,221.6814,Bełchatów,Generacja
+BEL 2-05,29.11.2026 05:30,183.0321,Bełchatów,Generacja
+BEL 4-06,29.11.2026 05:30,181.8964,Bełchatów,Generacja
+BEL 4-08,29.11.2026 05:30,184.2629,Bełchatów,Generacja
+BEL 4-09,29.11.2026 05:30,186.3287,Bełchatów,Generacja
+BEL 4-10,29.11.2026 05:30,205.8568,Bełchatów,Generacja
+BEL 4-11,29.11.2026 05:30,185.9035,Bełchatów,Generacja
+CHZ21S01,29.11.2026 05:30,48.79,Chorzów,Generacja
+CHZ21S02,29.11.2026 05:30,48.47,Chorzów,Generacja
+CZN_1S01,29.11.2026 05:30,177.7,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 05:30,230.7,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 05:30,121.6,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 05:30,151.7,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 05:30,107.769,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 05:30,125.604,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 05:30,96.761,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 05:30,660.2,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 05:30,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 05:30,129,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 05:30,129.8,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 05:30,131.6,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 05:30,96.91,Katowice,Generacja
+KOZ11S02,29.11.2026 05:30,140.7673,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 05:30,144.6534,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 05:30,145.0017,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 05:30,141.9699,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 05:30,144.952,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 05:30,315.9,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 05:30,512.3,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 05:30,78.4,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 05:30,82.6,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 05:30,492.8,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 05:30,411.4,Opole,Generacja
+OPL 4-06,29.11.2026 05:30,412.7,Opole,Generacja
+OSB_2S02,29.11.2026 05:30,130.5,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 05:30,140.2,Połaniec,Generacja
+POL_2S04,29.11.2026 05:30,140.3,Połaniec,Generacja
+POL24S09,29.11.2026 05:30,105.6,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 05:30,311.1235,Płock,Generacja
+RYB 2-06,29.11.2026 05:30,123.1,Rybnik,Generacja
+SNA22S05,29.11.2026 05:30,58.6,Skawina,Generacja
+TUR 2-03,29.11.2026 05:30,102.2,Turów,Generacja
+TUR 2-04,29.11.2026 05:30,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 05:30,102.8,Turów,Generacja
+TUR 2-06,29.11.2026 05:30,103.4,Turów,Generacja
+TUR 4-11,29.11.2026 05:30,198.9,Turów,Generacja
+ZGR22S01,29.11.2026 05:30,131.9742,Zielona Góra,Generacja
+LZA31S10,29.11.2026 05:30,129.8,Łaziska 3,Generacja
+LZA32S11,29.11.2026 05:30,129.1,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 05:30,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 05:30,-4.284,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 05:30,-198.1041,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 05:45,218.5481,Bełchatów,Generacja
+BEL 2-03,29.11.2026 05:45,222.4996,Bełchatów,Generacja
+BEL 2-04,29.11.2026 05:45,221.5648,Bełchatów,Generacja
+BEL 2-05,29.11.2026 05:45,183.1225,Bełchatów,Generacja
+BEL 4-06,29.11.2026 05:45,183.2063,Bełchatów,Generacja
+BEL 4-08,29.11.2026 05:45,185.3187,Bełchatów,Generacja
+BEL 4-09,29.11.2026 05:45,187.6231,Bełchatów,Generacja
+BEL 4-10,29.11.2026 05:45,206.4963,Bełchatów,Generacja
+BEL 4-11,29.11.2026 05:45,186.9047,Bełchatów,Generacja
+CHZ21S01,29.11.2026 05:45,48.79,Chorzów,Generacja
+CHZ21S02,29.11.2026 05:45,48.47,Chorzów,Generacja
+CZN_1S01,29.11.2026 05:45,177.7,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 05:45,231.6,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 05:45,102,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 05:45,151.8,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 05:45,111.003,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 05:45,123.555,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 05:45,102.842,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 05:45,509.6,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 05:45,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 05:45,129.8,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 05:45,130.3,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 05:45,130.2,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 05:45,96.85,Katowice,Generacja
+KOZ11S02,29.11.2026 05:45,149.3733,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 05:45,159.5909,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 05:45,158.5729,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 05:45,145.6597,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 05:45,160.0087,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 05:45,323.1,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 05:45,523.1,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 05:45,78.6,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 05:45,82.4,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 05:45,477.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 05:45,410.1,Opole,Generacja
+OPL 4-06,29.11.2026 05:45,413.4,Opole,Generacja
+OSB_2S02,29.11.2026 05:45,131.7,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 05:45,139.8,Połaniec,Generacja
+POL_2S04,29.11.2026 05:45,139,Połaniec,Generacja
+POL24S09,29.11.2026 05:45,106,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 05:45,308.6014,Płock,Generacja
+RYB 2-06,29.11.2026 05:45,123,Rybnik,Generacja
+SNA22S05,29.11.2026 05:45,56.9,Skawina,Generacja
+TUR 2-03,29.11.2026 05:45,102.2,Turów,Generacja
+TUR 2-04,29.11.2026 05:45,103.2,Turów,Generacja
+TUR 2-05,29.11.2026 05:45,103.1,Turów,Generacja
+TUR 2-06,29.11.2026 05:45,103.7,Turów,Generacja
+TUR 4-11,29.11.2026 05:45,198.9,Turów,Generacja
+ZGR22S01,29.11.2026 05:45,134.0558,Zielona Góra,Generacja
+LZA31S10,29.11.2026 05:45,129.4,Łaziska 3,Generacja
+LZA32S11,29.11.2026 05:45,128.5,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 05:45,-4.2458,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 05:45,-3.4829,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 05:45,-197.6082,Żarnowiec,Pobór
+BEL 2-02,29.11.2026 06:00,219.9857,Bełchatów,Generacja
+BEL 2-03,29.11.2026 06:00,221.0486,Bełchatów,Generacja
+BEL 2-04,29.11.2026 06:00,221.5724,Bełchatów,Generacja
+BEL 2-05,29.11.2026 06:00,190.5677,Bełchatów,Generacja
+BEL 4-06,29.11.2026 06:00,184.0381,Bełchatów,Generacja
+BEL 4-08,29.11.2026 06:00,195.0196,Bełchatów,Generacja
+BEL 4-09,29.11.2026 06:00,193.7944,Bełchatów,Generacja
+BEL 4-10,29.11.2026 06:00,206.307,Bełchatów,Generacja
+BEL 4-11,29.11.2026 06:00,191.202,Bełchatów,Generacja
+CHZ21S01,29.11.2026 06:00,52.91,Chorzów,Generacja
+CHZ21S02,29.11.2026 06:00,52.43,Chorzów,Generacja
+CZN_1S01,29.11.2026 06:00,177,EC Czechnica-2,Generacja
+STW42S12,29.11.2026 06:00,232.8,EC Stalowa Wola,Generacja
+LEC_1S01,29.11.2026 06:00,119.2,EC Wrotków,Generacja
+WLC_2S01,29.11.2026 06:00,151.8,EC Włocławek,Generacja
+BBR_1P01,29.11.2026 06:00,112.696,FW Biały Bór,Generacja
+DUN_1-01,29.11.2026 06:00,129.235,FW Dunowo,Generacja
+MSG_2P01,29.11.2026 06:00,109.775,FW Miejska Górka,Generacja
+JW2_4S07,29.11.2026 06:00,468.1,Jaworzno 2 JWCD,Generacja
+JW3_1S03,29.11.2026 06:00,4,Jaworzno 3,Generacja
+JW3_2S01,29.11.2026 06:00,128.9,Jaworzno 3,Generacja
+JW3_2S02,29.11.2026 06:00,129.5,Jaworzno 3,Generacja
+JW3_2S05,29.11.2026 06:00,130.1,Jaworzno 3,Generacja
+KAT_1S01,29.11.2026 06:00,97.33,Katowice,Generacja
+KOZ11S02,29.11.2026 06:00,148.9253,Kozienice 1,Generacja
+KOZ11S06,29.11.2026 06:00,159.3154,Kozienice 1,Generacja
+KOZ12S04,29.11.2026 06:00,159.5174,Kozienice 1,Generacja
+KOZ12S07,29.11.2026 06:00,151.1146,Kozienice 1,Generacja
+KOZ12S08,29.11.2026 06:00,159.1921,Kozienice 1,Generacja
+KOZ24S09,29.11.2026 06:00,323.4,Kozienice 2,Generacja
+KOZ24S11,29.11.2026 06:00,532.9,Kozienice 2,Generacja
+KLE 1-01,29.11.2026 06:00,80.1,Kraków Łęg,Generacja
+KLE 1-02,29.11.2026 06:00,81.2,Kraków Łęg,Generacja
+BPR_4P01,29.11.2026 06:00,507.4,MFW Baltic Power,Generacja
+OPL 4-05,29.11.2026 06:00,409.1,Opole,Generacja
+OPL 4-06,29.11.2026 06:00,413,Opole,Generacja
+OSB_2S02,29.11.2026 06:00,145,Ostrołęka B,Generacja
+POL_2S03,29.11.2026 06:00,139.6,Połaniec,Generacja
+POL_2S04,29.11.2026 06:00,140.6,Połaniec,Generacja
+POL24S09,29.11.2026 06:00,104,Połaniec 2-Pasywna,Generacja
+PLO_4S01,29.11.2026 06:00,308.9608,Płock,Generacja
+RYB 2-06,29.11.2026 06:00,123.2,Rybnik,Generacja
+SNA22S05,29.11.2026 06:00,56.6,Skawina,Generacja
+TUR 2-03,29.11.2026 06:00,102.1,Turów,Generacja
+TUR 2-04,29.11.2026 06:00,103.3,Turów,Generacja
+TUR 2-05,29.11.2026 06:00,103.4,Turów,Generacja
+TUR 2-06,29.11.2026 06:00,103.2,Turów,Generacja
+TUR 4-11,29.11.2026 06:00,198.8,Turów,Generacja
+ZGR22S01,29.11.2026 06:00,133.8949,Zielona Góra,Generacja
+LZA31S10,29.11.2026 06:00,129.9,Łaziska 3,Generacja
+LZA32S11,29.11.2026 06:00,128.5,Łaziska 3,Generacja
+ZRN_4-01,29.11.2026 06:00,-4.3984,Żarnowiec,Pobór
+ZRN_4-02,29.11.2026 06:00,-3.4829,Żarnowiec,Pobór
+ZRN_4-04,29.11.2026 06:00,-197.1504,Żarnowiec,Pobór
